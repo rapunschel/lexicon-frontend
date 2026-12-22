@@ -1,6 +1,60 @@
 * {
   box-sizing: border-box;
+  background-color: black;
 }
 
-garage-container {
+h1,
+div {
+  color: purple;
+}
+
+.garage-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.grid-garage {
+  display: grid;
+  height: 150px;
+  gap: 0.5rem;
+  background-color: darkslategray;
+  border: solid grey 1px;
+  padding: 0.25rem;
+  border-radius: 10px;
+  grid-template-rows: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.roadway {
+  grid-row: 1 / 4;
+  grid-column: 2 / 3;
+}
+
+.parking-spot.vip-limo {
+  background-color: rgb(58, 14, 80);
+  border: solid magenta 1px;
+  grid-area: 2 / 3 / 4 / 4;
+}
+
+.spot-3 {
+  grid-row: 3;
+  grid-column: 1;
+}
+
+.roadway {
+  display: flex;
+  color: white;
+  border-left: dashed white 1px;
+  border-right: dashed white 1px;
+  padding: 8px;
+}
+.parking-spot {
+  display: flex;
+  background-color: rgb(36, 33, 33);
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  border-radius: 10px;
+  border: solid grey 1px;
 }
