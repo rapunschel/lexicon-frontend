@@ -1,61 +1,83 @@
 <!DOCTYPE html>
-<html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
+<html lang="sv">
+
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="övning3.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!--[if gte mso 9]><xml>
-<mso:CustomDocumentProperties>
-<mso:xd_Signature msdt:dt="string"></mso:xd_Signature>
-<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor msdt:dt="string">Michael Svensson (L�rare)</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor>
-<mso:Order msdt:dt="string">34100.0000000000</mso:Order>
-<mso:xd_ProgID msdt:dt="string"></mso:xd_ProgID>
-<mso:_ExtendedDescription msdt:dt="string"></mso:_ExtendedDescription>
-<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author msdt:dt="string">Michael Svensson (L�rare)</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author>
-<mso:ComplianceAssetId msdt:dt="string"></mso:ComplianceAssetId>
-<mso:TemplateUrl msdt:dt="string"></mso:TemplateUrl>
-<mso:TriggerFlowInfo msdt:dt="string"></mso:TriggerFlowInfo>
-<mso:ContentTypeId msdt:dt="string">0x010100281FA75B4569DD438E9BAE20183E83D0</mso:ContentTypeId>
-<mso:_SourceUrl msdt:dt="string"></mso:_SourceUrl>
-<mso:_SharedFileIndex msdt:dt="string"></mso:_SharedFileIndex>
-<mso:TaxCatchAll msdt:dt="string"></mso:TaxCatchAll>
-<mso:MediaServiceImageTags msdt:dt="string"></mso:MediaServiceImageTags>
-<mso:lcf76f155ced4ddcb4097134ff3c332f msdt:dt="string"></mso:lcf76f155ced4ddcb4097134ff3c332f>
-</mso:CustomDocumentProperties>
-</xml><![endif]-->
-<title></title></head>
+    <meta name="description"
+        content="SmartParking Live visar lediga och upptagna parkeringsplatser i garaget. Se garagekartan, parkeringsinformation, priser och regler enkelt.">
+
+    <title>Parkeringsgarage - SmartParking Live</title>
+
+    <link rel="stylesheet" href="övning3.css">
+</head>
+
 <body>
 
-    <div id="header-section">
-        <div class="logo">SmartParking Live</div>
-        <div class="menu-links">
-            <a href="#karta">Karta</a><a href="#info">Info</a>
-        </div>
-    </div>
+    <header id="header-section">
 
-    <div id="content-area">
-        
-        <div class="garage-container">
-            <h4>Live-vy: Garageplan A</h4>
-            <p>Klicka på en ruta för att se detaljer.</p>
-            
+        <div class="logo">
+            SmartParking Live
+        </div>
+
+        <nav class="menu-links" aria-label="Huvudmeny">
+            <a href="#karta">Karta</a>
+            <a href="#info">Info</a>
+        </nav>
+
+    </header>
+
+    <main id="content-area">
+
+        <section class="garage-container" id="karta">
+
+            <h1>Live-vy: Garageplan A</h1>
+
+            <p>
+                Klicka på en ruta för att se detaljer.
+            </p>
+
             <div class="floor-layout">
-                <div class="spot">🚗</div>
-                <div class="spot">🚗</div>
-                <div class="spot"></div> <div class="spot">🚗</div>
+
+                <button class="spot" type="button" aria-label="Parkeringsruta 1: Upptagen">
+                    <span aria-hidden="true">🚗</span>
+                </button>
+
+                <button class="spot" type="button" aria-label="Parkeringsruta 2: Upptagen">
+                    <span aria-hidden="true">🚗</span>
+                </button>
+
+                <button class="spot" type="button" aria-label="Parkeringsruta 3: Ledig">
+                </button>
+
+                <button class="spot" type="button" aria-label="Parkeringsruta 4: Upptagen">
+                    <span aria-hidden="true">🚗</span>
+                </button>
+
             </div>
-        </div>
 
-        <div class="info-sidebar">
-            <h5>Priser och Regler</h5>
-            <p>Standardtaxa: 20kr/h. Orangea streckade linjer visar zongränsen.</p>
-        </div>
+        </section>
 
-    </div>
+        <section class="info-sidebar" id="info">
 
-    <div id="footer-area">
+            <h2>Priser och regler</h2>
+
+            <p>
+                Standardtaxa: 20 kr/h.
+                Orangea streckade linjer visar zongränsen.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer id="footer-area">
+
         <p>© 2026 SmartParking AB</p>
-    </div>
+
+    </footer>
 
 </body>
+
 </html>
