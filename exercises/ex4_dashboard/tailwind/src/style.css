@@ -1,1 +1,32 @@
 @import "tailwindcss";
+
+body {
+  @apply min-h-screen flex flex-col;
+}
+
+header {
+  @apply flex items-center justify-center text-center sm:justify-start;
+  @apply bg-gray-950;
+  @apply text-white h-12 font-bold;
+}
+
+footer {
+  @apply text-center bg-gray-950 text-gray-200;
+}
+
+main {
+  @apply grid grid-cols-[0.5fr_3fr];
+  @apply flex-1;
+}
+
+nav {
+  @apply flex flex-col p-4 gap-y-4;
+}
+
+nav > a {
+  @apply flex justify-center items-center h-9;
+}
+
+nav > a[aria-current="page"] {
+  @apply bg-blue-600 text-white rounded-lg;
+}

@@ -6,11 +6,106 @@
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Admin Dashboard för SmartParking</title>
+  <link href="/src/style.css" rel="stylesheet">
 </head>
 
 <body>
-  <div id="app"></div>
-  <script type="module" src="/src/main.js"></script>
+  <header>
+    <p>SmartParking Admin </p>
+  </header>
+
+
+  <main>
+    <nav>
+      <a aria-current="page" href="">Översikt
+        (Dashboard)</a>
+      <a href="">Kameravyer</a>
+      <a href="">Prisinställningar</a>
+    </nav>
+
+    <div class="main-container">
+      <div class="card-container">
+        <div class="card">
+          <p>INTÄKTER IDAG</p>
+          <p>4 500 kr</p>
+        </div>
+        <div class="card">
+          <p>AKTUELL BELÄGGNING</p>
+          <p>87%</p>
+        </div>
+        <div class="card">
+          <p>FELANMÄLDA RUTOR</p>
+          <p>1 st</p>
+        </div>
+      </div>
+
+      <section>
+        <h2>Senaste aktivitet</h2>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Reg-nr</th>
+              <th>Tidpunkt (In)</th>
+              <th>Ruta</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td>ABC-123</td>
+              <td>14:22</td>
+              <td>Ruta 04</td>
+              <td>Aktiv</td>
+            </tr>
+            <tr>
+              <td>XYZ-987</td>
+              <td>14:05</td>
+              <td>Ruta 19</td>
+              <td>Aktiv</td>
+            </tr>
+            <tr>
+              <td>KML-442</td>
+              <td>13:58</td>
+              <td>Ruta 12</td>
+              <td>Avslutad</td>
+            </tr>
+            <tr>
+              <td>LZX-757</td>
+              <td>11:23</td>
+              <td>Ruta 11</td>
+              <td>Aktiv</td>
+            </tr>
+            <tr>
+              <td>ULL-147</td>
+              <td>10:57</td>
+              <td>Ruta 01</td>
+              <td>Aktiv</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Aktuella felanmälningar</h2>
+
+        <article>
+          <h3>Ruta 14</h3>
+          <p>Laddstolpe ur funktion (Kortslutning).</p>
+          <button type="button">Markera som åtgärdad</button>
+        </article>
+
+      </section>
+    </div>
+
+
+  </main>
+
+  <footer>
+    <p>© 2026 SmartParking AB — Internkontroll </p>
+  </footer>
+
 </body>
 
 </html>
