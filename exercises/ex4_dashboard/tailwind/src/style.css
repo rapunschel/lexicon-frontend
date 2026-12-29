@@ -34,6 +34,41 @@ nav > a[aria-current="page"] {
   @apply bg-blue-600 text-white rounded-lg font-bold;
 }
 
+h1 {
+  @apply text-2xl font-bold;
+}
+
+/* Cards */
+.card-container {
+  @apply flex gap-4;
+}
+
+.card {
+  @apply flex flex-1 gap-4 flex-col;
+  @apply border-2  border-gray-300 rounded-lg p-4;
+  @apply border-l-8 border-l-blue-700;
+}
+
+.card-value {
+  @apply font-bold text-3xl;
+}
+
+.card-columns {
+  @apply flex flex-row;
+}
+
+.card-columns > :last-child {
+  @apply ml-auto self-center;
+}
+
+/* .card-columns {
+  @apply flex flex-row items-center w-full;
+}
+
+.card-columns > :last-child {
+  @apply ml-auto text-right;
+} */
+
 section > h2 {
   @apply font-bold;
 }
@@ -71,16 +106,20 @@ tbody tr:nth-child(even) {
   @apply bg-gray-50;
 }
 
-section {
+section,
+table,
+.card-container,
+.issue-report {
   @apply mt-4;
 }
 
 .issue-report {
   @apply flex flex-row gap-4 items-center;
-  @apply mt-2;
+  /* @apply mt-2; */
   @apply border-2 rounded-md p-2 border-gray-200;
 }
 
+.card-status,
 .issue-report > button {
   @apply bg-red-600 text-white font-bold rounded-md p-1;
   @apply ml-auto;
