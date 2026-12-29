@@ -5,7 +5,7 @@ body {
 }
 
 header {
-  @apply flex items-center justify-center text-center sm:justify-start;
+  @apply flex items-center justify-center text-center md:justify-start;
   @apply bg-gray-950;
   @apply text-white h-12 font-bold;
   @apply p-4;
@@ -24,7 +24,7 @@ main {
   @apply flex-1;
 }
 nav {
-  @apply flex flex-row p-4 gap-x-4  min-h-4 md:flex-col md:gap-y-4;
+  @apply flex flex-row p-4 gap-x-4 justify-center min-h-4 md:flex-col md:gap-y-4;
   @apply bg-gray-100;
 }
 nav > a {
@@ -60,14 +60,6 @@ h1 {
 .card-columns > :last-child {
   @apply ml-auto self-center;
 }
-
-/* .card-columns {
-  @apply flex flex-row items-center w-full;
-}
-
-.card-columns > :last-child {
-  @apply ml-auto text-right;
-} */
 
 section > h2 {
   @apply font-bold;
