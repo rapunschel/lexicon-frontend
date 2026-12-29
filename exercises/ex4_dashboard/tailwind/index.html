@@ -101,7 +101,9 @@
         <article class="issue-report">
           <h3>Ruta 14:</h3>
           <p>Laddstolpe ur funktion (Kortslutning).</p>
-          <button type="button">Markera som åtgärdad</button>
+          <button type="button" onclick="document.getElementById('repairModal').classList.remove('hidden')">
+            Markera som åtgärdad
+          </button>
         </article>
 
       </section>
@@ -114,6 +116,24 @@
     <p>© 2026 SmartParking AB — Internkontroll </p>
   </footer>
 
+  <!-- Modal  -->
+  <div id="repairModal" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center">
+    <div class="bg-white rounded-lg p-6">
+      <p>Vill du markera denna ruta som reparerad?</p>
+
+      <div class="flex justify-end gap-2 mt-4">
+        <button class="bg-red-600 text-white font-bold rounded-md p-1"
+          onclick="document.getElementById('repairModal').classList.add('hidden')">
+          Stäng
+        </button>
+
+        <button class="bg-green-600 text-white font-bold rounded-md p-1"
+          onclick="document.getElementById('repairModal').classList.add('hidden')">
+          Bekräfta
+        </button>
+      </div>
+    </div>
+  </div>
 </body>
 
 </html>
