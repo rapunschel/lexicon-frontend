@@ -71,6 +71,24 @@ tbody tr:nth-child(even) {
   @apply bg-gray-50;
 }
 
+section {
+  @apply mt-4;
+}
+
+.issue-report {
+  @apply flex flex-row gap-4 items-center;
+  @apply mt-2;
+  @apply border-2 rounded-md p-2 border-gray-200;
+}
+
+.issue-report > button {
+  @apply bg-red-600 text-white font-bold rounded-md p-1;
+  @apply ml-auto;
+}
+.issue-report > h3 {
+  @apply text-red-600 font-bold;
+}
+
 .status-active,
 .status-done {
   @apply px-2 py-1 rounded-lg text-white font-bold;
